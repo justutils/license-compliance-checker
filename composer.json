@@ -9,10 +9,10 @@
     "spdx",
     "dependencies"
   ],
-  "homepage": "https://github.com/swolley/license-compliance-checker#readme",
+  "homepage": "https://github.com/justutils/license-compliance-checker#readme",
   "support": {
-    "issues": "https://github.com/swolley/license-compliance-checker/issues",
-    "source": "https://github.com/swolley/license-compliance-checker"
+    "issues": "https://github.com/justutils/license-compliance-checker/issues",
+    "source": "https://github.com/justutils/license-compliance-checker"
   },
   "bin": [
     "check-licenses"

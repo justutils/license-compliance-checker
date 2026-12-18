@@ -1,6 +1,6 @@
 # license-compliance-checker
 
-[![Tests](https://github.com/swolley/license-compliance-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/swolley/license-compliance-checker/actions/workflows/tests.yml)
+[![Tests](https://github.com/justutils/license-compliance-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/justutils/license-compliance-checker/actions/workflows/tests.yml)
 
 Check the licenses of a project's dependencies against the project license. One bash script, any ecosystem:
 it looks at every license file, SPDX header, submodule and package manifest in the tree, so it works the same on a
@@ -14,7 +14,7 @@ C++ project with `vendors/`, an npm or Composer project, a Rust or Python one.
 ## Installation
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/swolley/license-compliance-checker/master/check-licenses -o check-licenses
+curl -fsSL https://raw.githubusercontent.com/justutils/license-compliance-checker/master/check-licenses -o check-licenses
 chmod +x check-licenses
 ```
 
@@ -112,7 +112,7 @@ bats tests/bats          # test suite (bats-core)
 shellcheck -x check-licenses
 ```
 
-Source: [github.com/swolley/license-compliance-checker](https://github.com/swolley/license-compliance-checker). Design: `docs/superpowers/specs/`, plan: `docs/superpowers/plans/`.
+Source: [github.com/justutils/license-compliance-checker](https://github.com/justutils/license-compliance-checker). Design: `docs/superpowers/specs/`, plan: `docs/superpowers/plans/`.
 
 ## License
 
