@@ -2,7 +2,7 @@
 # check-licenses: check the licenses of a project's dependencies against the project license.
 # Requires bash 4.4+ and jq. See README.md.
 
-LCC_VERSION="2.0.0"
+LCC_VERSION="2.1.0"
 
 # Field separator of the records passed between stages (ASCII unit separator).
 # Not TAB: tab is IFS whitespace, so `read` would collapse empty fields.

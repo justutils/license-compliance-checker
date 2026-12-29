@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-29
+
 ### Fixed
 
 - The Nette license text, a choice between the New BSD License and GPL version 2 or 3, is read as `BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only` instead of `GPL-2.0-only`: it agrees with the manifests of the Nette packages and of `dg/bypass-finals`, and copies bundled without a manifest are no longer forbidden under a GPL-3.0 or AGPL-3.0 project.
@@ -55,5 +57,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Exit codes: 0 (OK), 1 (some dependencies not allowed), 2 (error: invalid path, no config, no project license).
 - Test suite (Pest) with 100% code coverage.
 
-[Unreleased]: https://github.com/justutils/license-compliance-checker/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/justutils/license-compliance-checker/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/justutils/license-compliance-checker/releases/tag/v2.1.0
 [1.0.0]: https://github.com/justutils/license-compliance-checker/releases/tag/v1.0.0
