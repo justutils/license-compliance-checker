@@ -33,6 +33,7 @@ jobs:
 
   # After a push to master, tags and releases a new version of check-licenses.
   release:
+    needs: test
     permissions:
       contents: write
     uses: justutils/.github/.github/workflows/release.yml@claude/friendly-shannon-0hc6dm
