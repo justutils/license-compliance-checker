@@ -36,6 +36,6 @@ jobs:
     needs: test
     permissions:
       contents: write
-    uses: justutils/.github/.github/workflows/release.yml@claude/friendly-shannon-0hc6dm
+    uses: justutils/.github/.github/workflows/release.yml@master
     with:
       version-file: check-licenses
